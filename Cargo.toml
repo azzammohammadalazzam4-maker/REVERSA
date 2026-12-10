@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/reversa-core",
+    "crates/reversa-cli",
+    "crates/reversa-bench",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Mohammad Hossam Alazzam"]
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"

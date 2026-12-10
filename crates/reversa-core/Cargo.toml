@@ -1,0 +1,13 @@
+[package]
+name = "reversa-core"
+description = "REVERSA core: local filesystem history, content-addressed storage and recovery planning."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[lib]
+name = "reversa_core"
+path = "src/lib.rs"
+
+[dependencies]

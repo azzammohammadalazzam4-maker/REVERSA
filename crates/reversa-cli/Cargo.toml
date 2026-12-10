@@ -1,0 +1,14 @@
+[package]
+name = "reversa-cli"
+description = "REVERSA command-line interface."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "reversa"
+path = "src/main.rs"
+
+[dependencies]
+reversa-core = { path = "../reversa-core" }
