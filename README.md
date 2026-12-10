@@ -6,7 +6,7 @@ REVERSA records what happens to your files, keeps the content of each version in
 local content-addressed store, and restores a selected past version into a new
 folder without touching your current files.
 
-Founder and Project Director: **Mohammad Hossam Alazzam**
+Founder and Project Director: **Muhammad Husam Al-Azzam** (محمد حسام العزام)
 License: **MIT**
 
 Status: pre-release `0.1.0`. The Rust workspace compiles and the frontend passes
