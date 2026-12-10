@@ -27,4 +27,4 @@ This applies to issues, pull requests, discussions, and any project space.
 The maintainer may edit, remove, or reject contributions that break these rules,
 and may block repeat offenders. Report problems privately to the maintainer.
 
-Founder and Project Director: Mohammad Hossam Alazzam.
+Founder and Project Director: Muhammad Husam Al-Azzam.
